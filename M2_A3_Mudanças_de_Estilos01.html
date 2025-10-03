@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício Mudança de Estilo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bahiana&family=Karantina:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="../BattleCard/style/M2_A3_Mudanças_de_Estilos_Exercício.css"><!--M2_A3_Mudanças_de_Estilos_Exercício.css-->
+</head>
+
+<body>
+    
+    <div class="background_rgba">
+
+        <div class="container">
+        
+            <h1> DC COMICS</h1>
+            <p>Let's see the battle of some <span> DC </span> heroes</p>
+            <p>click to know who wins this battle:</p>
+
+            <div class="cards" onclick="ChangeCard02()">
+                <div class="catwomancard" id="cat_lose"><button>Cat Woman</button></div>
+                <div class="mulhermaravilhacard" id="mulher_win"><button>Wonder Woman</button></div>
+                <button id="Keep_card_text02">Wonder Woman Wins</button>
+            </div>
+
+            <button id="next_button"><a href="../BattleCard/M2_A3_Mudanças_de_Estilos02.html"> <!--M2_A3_Mudanças_de_Estilos02.html-->NEXT BATTLE</a></button>
+
+        </div>
+
+    </div>
+
+    <script src="../BattleCard/script/M2_A3_Mudanças_de_Estilos_Exercício.js"></script>
+
+</body>
+
+
+
+</html>
+
+   <!--
+Professor,
+
+Porque eu não consigo colocar para mudar a minha tela de fundo da pagina: M2_A3_Mudanças de estilos07.html (ou qualquer outra), 
+
+colocando no html esse id: 
+
+<body id="image_backgroung_change"> no body e css: #image_backgroung_change {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-image: url('batman_gif.gif');
+    background-position: top;
+    background-size: cover;
+    height: 100vh;
+    width: auto;
+    display: none;
+}
+
+e no java sc: 
+
+function ChangeCard08 () {
+    document.getElementById("superman_win").style.display = "block";
+    document.getElementById("maravilha_lose").style.display = "none";
+    document.getElementById("Keepbutton08").style.display = "block";
+    document.getElementById("superman_win").style.display = "none";
+    document.getElementById("next_button").style.display = "block";
+
+    
+   * document.getElementById("image_backgroung_change").style.display = "block"; *
+}
+
+Sendo que: o meu:
+
+<button id="next_button"><a href="M2_A3_Mudanças_de_Estilos02.html">NEXT BATTLE</a></button> 
+
+funciona no CSS com display block e no java sc function... display block.
+Deixei todos eles como comentário para poder identificar/entender..
+
+Minha intenção é que ao clicar no card vencedor a tela de fundo mude sem que eu precise mudar isso criando uma outra página 
+(que foi o que eu "tive" que fazer no final do exercício) e sem inserir a função onclick no body já que o next_button funciona dessa maneira. 
+
+Outra coisa: Eu gostaria de centralizar todos os buttons dos cards logo abaixo deles com margin-bottom no card ou margin-top no button
+e deixar horizontalmente centralizado, porém, se eu deixo eles fora da div: "cards" onde está o meu: onclick="ChangeCard02()" eles não funcionam, 
+o que não entendi é que o "next_button" funciona, ou eu não tenha entendido o sentido do contexto.
+
+Obs. Se notar no CSS eu tiver que colocar medidas individuais com margin left, e margin top que fica estranho (parece uma gambiarra, ou é kkk)
+
+Outra coisa queria deixar o position dos ".cards .####:hover todos com -10deg(card da esquerda) e +10deg(card da direita), 
+porém na medida que passo de fase eu vou mantendo os cards, alguns mudam o position e ficam fora do padrão criado, 
+e gostaria que ficassem padrão, eu só consigo fazer isso criando uma nova class no nome do card e alterando o position deles no CSS? Ou tem uma forma 
+melhor de fazer isso?
+
+Se puder me explicar sobre a medida 100vh também seria bom, não entendi muito bem o contexto dela!
+   -->
